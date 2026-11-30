@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Nov 30 | 2:00 p.m. | 04 | Alejandro Ocampo Escobar / Joshua Franco Ortegon | 1 | Smart Parking |
 | Nov 30 | 2:30 p.m. | 07 | Jose Luis Perea Martinez / Sergio Alejandro Henao Caicedo | 3 | Video Game Store |
-| Nov 30 | 3:00 p.m. | 06 | Juan Felipe Cardona Cardenas / Diego Alejandro Ocampo Ospina | 5 | Movie Rental |
+| Nov 30 | 4:00 p.m. | 06 | Juan Felipe Cardona Cardenas / Diego Alejandro Ocampo Ospina | 5 | Movie Rental |
 | Dic 01 | 8:30 a.m. | 10 | Juan Sebastián Salinas Ramírez / Daniel Santiago Losada Cogua | 6 | Event Ticketing |
 | Dic 01 | 9:00 a.m. | 09 | Kevin Samuel León Uribe | 10 | Pharmacy Inventory |
 | Dic 01 | 9:30 a.m. | 03 | David Fernando Arias Castrillón / Esteban Gonzalez García | 7 | Restaurant Order Management |
