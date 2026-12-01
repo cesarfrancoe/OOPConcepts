@@ -39,7 +39,7 @@
 
 ---
 
-## Horaios examen final
+## Horarios examen final
 
 ### Condiciones para el examen
 
