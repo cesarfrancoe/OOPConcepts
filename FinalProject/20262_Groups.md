@@ -4,34 +4,38 @@
 
 ### Grupo 02
 
-| Fecha | Hora | Equipo | Integrantes | ID del proyecto | Nombre del proyecto |
-| --- | --- | --- | --- | --- | --- |
-| Nov 30 | 2:00 p.m. | 04 | Alejandro Ocampo Escobar / Joshua Franco Ortegon | 1 | Smart Parking |
-| Nov 30 | 2:30 p.m. | 07 | Jose Luis Perea Martinez / Sergio Alejandro Henao Caicedo | 3 | Video Game Store |
-| Nov 30 | 4:00 p.m. | 06 | Juan Felipe Cardona Cardenas / Diego Alejandro Ocampo Ospina | 5 | Movie Rental |
-| Dic 01 | 8:30 a.m. | 10 | Juan Sebastián Salinas Ramírez / Daniel Santiago Losada Cogua | 6 | Event Ticketing |
-| Dic 01 | 9:00 a.m. | 09 | Kevin Samuel León Uribe | 10 | Pharmacy Inventory |
-| Dic 01 | 9:30 a.m. | 03 | David Fernando Arias Castrillón / Esteban Gonzalez García | 7 | Restaurant Order Management |
-| Dic 01 | 10:00 a.m. | 05 | Alan Gomez Ortiz / Valeria Alexandra Claro Vargas | 1 | Smart Parking |
-| Dic 01 | 10:30 a.m. | 02 | Yurany Acevedo Durán / Juan Andrés Martínez Gutiérrez | 3 | Video Game Store |
-| Dic 01 | 11:00 a.m. | 08 | Leonardo Antonio Rivera Higidio / Sebastián Velasco Pérez | 5 | Movie Rental |
-| Dic 01 | 11:30 a.m. | 01 | Luis Álvaro Velásquez Rodríguez | 11 | Clothing Store Management |
+| Fecha | Hora | Equipo | Integrantes | ID del proyecto | Nombre del proyecto | Estado de entrega |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nov 30 | 2:00 p.m. | 04 | Alejandro Ocampo Escobar / Joshua Franco Ortegon | 1 | Smart Parking | Entregado |
+| Nov 30 | 2:30 p.m. | 07 | Jose Luis Perea Martinez / Sergio Alejandro Henao Caicedo | 3 | Video Game Store | Entregado |
+| Nov 30 | 4:00 p.m. | 06 | Juan Felipe Cardona Cardenas / Diego Alejandro Ocampo Ospina | 5 | Movie Rental | Entregado |
+| Dic 01 | 8:30 a.m. | 10 | Juan Sebastián Salinas Ramírez / Daniel Santiago Losada Cogua | 6 | Event Ticketing | Entregado |
+| Dic 01 | 9:00 a.m. | 09 | Kevin Samuel León Uribe | 10 | Pharmacy Inventory | Entregado |
+| Dic 01 | 9:30 a.m. | 03 | David Fernando Arias Castrillón / Esteban Gonzalez García | 7 | Restaurant Order Management | Entregado |
+| Dic 01 | 10:00 a.m. | 05 | Alan Gomez Ortiz / Valeria Alexandra Claro Vargas | 1 | Smart Parking | Entregado |
+| Dic 01 | 10:30 a.m. | 02 | Yurany Acevedo Durán / Juan Andrés Martínez Gutiérrez | 3 | Video Game Store | Entregado |
+| Dic 01 | 11:00 a.m. | 08 | Leonardo Antonio Rivera Higidio / Sebastián Velasco Pérez | 5 | Movie Rental | Entregado |
+| Dic 01 | 11:30 a.m. | 01 | Luis Álvaro Velásquez Rodríguez | 11 | Clothing Store Management | Entregado |
+
+**Nota:** Los equipos que no hayan entregado el archivo ZIP antes de la medianoche del domingo 29 de noviembre de 2026 tendrán una penalización de **1,0 punto en la nota del proyecto entregado** (componente correspondiente al 40 % de la calificación final).
 
 ### Grupo 03
 
-| Fecha | Hora | Equipo | Integrantes | ID del proyecto | Nombre del proyecto |
-| --- | --- | --- | --- | --- | --- |
-| Nov 30 | 8:30 a.m. | 05 | Juan Manuel Ramirez Cardona / Rafael Marin Quintero | 10 | Pharmacy Inventory |
-| Nov 30 | 9:00 a.m. | 06 | Alejandro Aguirre Torres | 7 | Restaurant Order Management |
-| Dic 01 | 8:00 a.m. | 02 | David Quinchia Morcillo / Daniel Sebastian Narvaez Muñoz | 1 | Smart Parking |
-| Dic 03 | 10:00 a.m. | 04 | María Camila Orozco Reinosa / Ricardo Peña Henao | 7 | Restaurant Order Management |
-| Dic 03 | 10:30 a.m. | 08 | Sofia Buitrago Cardona / Santiago Loaiza Giraldo | 3 | Video Game Store |
-| Dic 03 | 11:00 a.m. | 03 | Mateo Piedrahita Ortiz / Sergio López Loaiza | 1 | Smart Parking |
-| Dic 03 | 11:30 a.m. | 09 | Sarah Maria Erazo Sanchez | 3 | Video Game Store |
-| Dic 03 | 3:00 p.m. | 11 | Samuel Bartolo Ospina | 6 | Event Ticketing |
-| Dic 04 | 10:00 a.m. | 10 | Andrés Mauricio López Mutis | 5 | Movie Rental |
-| Dic 04 | 10:30 a.m. | 01 | Laura Sofia Alzate Salazar / Nicolás Lemus Mora | 9 | Gym Membership Management |
-| Dic 04 | 11:00 a.m. | 07 | Jeronimo Lopez Tangarife | 9 | Gym Membership Management |
+| Fecha | Hora | Equipo | Integrantes | ID del proyecto | Nombre del proyecto | Estado de entrega |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nov 30 | 8:30 a.m. | 05 | Juan Manuel Ramirez Cardona / Rafael Marin Quintero | 10 | Pharmacy Inventory | Entregado |
+| Nov 30 | 9:00 a.m. | 06 | Alejandro Aguirre Torres | 7 | Restaurant Order Management | Entregado |
+| Dic 01 | 8:00 a.m. | 02 | David Quinchia Morcillo / Daniel Sebastian Narvaez Muñoz | 1 | Smart Parking | Entregado |
+| Dic 03 | 10:00 a.m. | 04 | María Camila Orozco Reinosa / Ricardo Peña Henao | 7 | Restaurant Order Management | Entregado |
+| Dic 03 | 10:30 a.m. | 08 | Sofia Buitrago Cardona / Santiago Loaiza Giraldo | 3 | Video Game Store | Entregado |
+| Dic 03 | 11:00 a.m. | 03 | Mateo Piedrahita Ortiz / Sergio López Loaiza | 1 | Smart Parking | Entregado |
+| Dic 03 | 11:30 a.m. | 09 | Sarah Maria Erazo Sanchez | 3 | Video Game Store | Entregado |
+| Dic 03 | 3:00 p.m. | 11 | Samuel Bartolo Ospina | 6 | Event Ticketing | Entregado |
+| Dic 04 | 10:00 a.m. | 10 | Andrés Mauricio López Mutis | 5 | Movie Rental | Sin entrega ZIP |
+| Dic 04 | 10:30 a.m. | 01 | Laura Sofia Alzate Salazar / Nicolás Lemus Mora | 9 | Gym Membership Management | Entregado |
+| Dic 04 | 11:00 a.m. | 07 | Jeronimo Lopez Tangarife | 9 | Gym Membership Management | Sin entrega ZIP |
+
+**Nota:** Los equipos que no hayan entregado el archivo ZIP antes de la medianoche del domingo 29 de noviembre de 2026 tendrán una penalización de **1,0 punto en la nota del proyecto entregado** (componente correspondiente al 40 % de la calificación final).
 
 ---
 
