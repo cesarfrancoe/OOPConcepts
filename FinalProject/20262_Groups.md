@@ -15,7 +15,7 @@
 | Dic 01 | 10:00 a.m. | 05 | Alan Gomez Ortiz / Valeria Alexandra Claro Vargas | 1 | Smart Parking | Entregado |
 | Dic 01 | 10:30 a.m. | 02 | Yurany Acevedo Durán / Juan Andrés Martínez Gutiérrez | 3 | Video Game Store | Entregado |
 | Dic 01 | 11:00 a.m. | 08 | Leonardo Antonio Rivera Higidio / Sebastián Velasco Pérez | 5 | Movie Rental | Entregado |
-| Dic 01 | 11:30 a.m. | 01 | Luis Álvaro Velásquez Rodríguez | 11 | Clothing Store Management | Entregado |
+| Dic 03 | 9:00 a.m. | 01 | Luis Álvaro Velásquez Rodríguez | 11 | Clothing Store Management | Entregado |
 
 **Nota:** Los equipos que no hayan entregado el archivo ZIP antes de la medianoche del domingo 29 de noviembre de 2026 tendrán una penalización de **1,0 punto sobre la calificación total del proyecto final**, aplicada después de consolidar el proyecto entregado (40 %), la sustentación compartida (30 %) y la sustentación individual (30 %).
 
