@@ -17,7 +17,7 @@
 | Dic 01 | 11:00 a.m. | 08 | Leonardo Antonio Rivera Higidio / Sebastián Velasco Pérez | 5 | Movie Rental | Entregado |
 | Dic 01 | 11:30 a.m. | 01 | Luis Álvaro Velásquez Rodríguez | 11 | Clothing Store Management | Entregado |
 
-**Nota:** Los equipos que no hayan entregado el archivo ZIP antes de la medianoche del domingo 29 de noviembre de 2026 tendrán una penalización de **1,0 punto en la nota del proyecto entregado** (componente correspondiente al 40 % de la calificación final).
+**Nota:** Los equipos que no hayan entregado el archivo ZIP antes de la medianoche del domingo 29 de noviembre de 2026 tendrán una penalización de **1,0 punto sobre la calificación total del proyecto final**, aplicada después de consolidar el proyecto entregado (40 %), la sustentación compartida (30 %) y la sustentación individual (30 %).
 
 ### Grupo 03
 
@@ -35,7 +35,7 @@
 | Dic 04 | 10:30 a.m. | 01 | Laura Sofia Alzate Salazar / Nicolás Lemus Mora | 9 | Gym Membership Management | Entregado |
 | Dic 04 | 11:00 a.m. | 07 | Jeronimo Lopez Tangarife | 9 | Gym Membership Management | Sin entrega ZIP |
 
-**Nota:** Los equipos que no hayan entregado el archivo ZIP antes de la medianoche del domingo 29 de noviembre de 2026 tendrán una penalización de **1,0 punto en la nota del proyecto entregado** (componente correspondiente al 40 % de la calificación final).
+**Nota:** Los equipos que no hayan entregado el archivo ZIP antes de la medianoche del domingo 29 de noviembre de 2026 tendrán una penalización de **1,0 punto sobre la calificación total del proyecto final**, aplicada después de consolidar el proyecto entregado (40 %), la sustentación compartida (30 %) y la sustentación individual (30 %).
 
 ---
 
