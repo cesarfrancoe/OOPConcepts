@@ -32,8 +32,6 @@
 | Dic 03 | 11:30 a.m. | 09 | Sarah Maria Erazo Sanchez | 3 | Video Game Store | Entregado |
 | Dic 03 | 3:00 p.m. | 11 | Samuel Bartolo Ospina | 6 | Event Ticketing | Entregado |
 | Dic 03 | 4:50 p.m. | 01 | Laura Sofia Alzate Salazar / Nicolás Lemus Mora | 9 | Gym Membership Management | Entregado |
-| ~~Dic 04~~ | ~~10:00 a.m.~~ | 10 | ~~Andrés Mauricio López Mutis~~ | 5 | Movie Rental | No entregado |
-| ~~Dic 04~~ | ~~11:00 a.m.~~ | 07 | ~~Jeronimo Lopez Tangarife~~ | 9 | Gym Membership Management | No entregado |
 
 **Nota:** Los equipos que no hayan entregado el archivo ZIP antes de la medianoche del domingo 29 de noviembre de 2026 tendrán una penalización de **1,0 punto sobre la calificación total del proyecto final**, aplicada después de consolidar el proyecto entregado (40 %), la sustentación compartida (30 %) y la sustentación individual (30 %).
 
