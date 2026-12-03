@@ -31,3 +31,6 @@ Desktop.ini
 .env.*
 !.env.example
 !.env.sample
+
+# Local student grades
+/FinalProject/20262_Notas_proyecto_final.csv
